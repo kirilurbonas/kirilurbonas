@@ -82,7 +82,7 @@
 
 ### 📜 Certifications
 
-**Microsoft AI &amp; ML Engineering** · **IBM DevOps &amp; Software Engineering** · **IBM Full Stack Developer** · **Google IT Support** — *Coursera*
+**Microsoft AI &amp; ML Engineering** · **IBM DevOps &amp; Software Engineering** · **IBM Full Stack Developer** · **Google IT Support** 
 
 <!--
 ════════════════════════════════════════════════════════════════════════════
