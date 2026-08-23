@@ -2,9 +2,9 @@
 
 # Kiril Urbonas
 
-### DevOps &amp; Platform Engineer — building production **AI/ML infrastructure**
+### AI Engineer &times; Platform Engineer — I build **LLM products** and the **infrastructure that runs them**
 
-`AWS` · `Azure` · `Kubernetes` · `Terraform` · `CI/CD` · `DevSecOps` · `LLMOps`
+`LLMs & RAG` · `Python` · `FastAPI` · `Kubernetes` · `Terraform` · `AWS` · `Azure` · `DevSecOps`
 
 <a href="https://www.linkedin.com/in/kiril-urbonas-22089017a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:kiril.u@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -14,16 +14,34 @@
 
 ---
 
-8+ years owning cloud infrastructure at scale — now working where **DevOps meets AI**: deploying self-hosted, air-gapped LLMs on Kubernetes for regulated Fortune 500 clients, wiring RAG pipelines into production, and baking security into every stage of CI/CD. I care about reliability, developer velocity, and eliminating toil at the root.
+I build AI-driven products end to end — RAG pipelines, LLM-powered developer tooling, ML inference services — on top of 8+ years running cloud infrastructure at scale. That pairing is the whole point: prototyping with a model is the easy part, and everything after it (serving, securing, scaling, and paying for it) is where projects actually live or die.
 
-🔭 **Currently building** — `sovereign-llm`, an air-gapped LLM serving platform on Kubernetes (Helm · KEDA autoscaling · Terraform · default-deny networking for data residency).
+🔭 **Currently building** — LLM-powered developer tooling: AI security triage that separates real risk from scanner noise ([VulnSift](https://github.com/kirilurbonas/VulnSift)) and a secrets platform that stops credentials before they reach a commit ([SecretSentinel](https://github.com/kirilurbonas/SecretSentinel)).
 
 ### 🔧 Focus areas
 
-- **AI/ML Platform** — air-gapped LLM serving (Ollama / vLLM), model isolation &amp; RBAC, RAG pipelines, LLM evaluation in CI
-- **Platform &amp; IaC** — EKS / AKS, reusable Terraform module libraries, GitOps (ArgoCD), self-service infrastructure
-- **DevSecOps** — SAST / SCA / IaC scanning, policy-as-code, supply-chain security, SOC2 / ISO27001
-- **SRE &amp; FinOps** — SLOs, observability (Prometheus / Grafana / OpenTelemetry), cost reduction, incident response
+- **LLM applications** — RAG pipelines end to end (chunking, embeddings, vector search, citation-grounded answers), Claude &amp; OpenAI API integration, prompt/cost controls, streaming UX
+- **ML services** — reproducible training pipelines, real-time and batch inference APIs, versioned model artifacts with metrics, health probes and deployment readiness
+- **Platform &amp; IaC** — EKS / AKS, reusable Terraform module libraries, GitOps (ArgoCD), self-hosted &amp; air-gapped LLM serving, self-service infrastructure
+- **DevSecOps &amp; SRE** — SAST / SCA / IaC scanning, SBOM and supply-chain security (SLSA), SLOs, observability (Prometheus / Grafana / OpenTelemetry), FinOps
+
+### 📌 AI &amp; ML projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**RAG-DocQA**](https://github.com/kirilurbonas/RAG-DocQA) | Document Q&amp;A over PDF / DOCX / Markdown — semantic retrieval, streaming answers, every response traced back to its source chunk | FastAPI · ChromaDB · sentence-transformers · React |
+| [**SalesCoPilot**](https://github.com/kirilurbonas/SalesCoPilot) | RAG sales assistant — account intelligence over CRM data, personalized email generation, call-transcript summarization | LangChain · ChromaDB · GPT-4 Turbo · Streamlit |
+| [**ResumeForge**](https://github.com/kirilurbonas/ResumeForge) | Resume analysis &amp; ATS optimization — parsing, skills-gap scoring against job posts, 7+ templates, DOCX/PDF export | FastAPI · SQLAlchemy · OpenAI · React |
+| [**Customer-Retention-Intelligence-Platform**](https://github.com/kirilurbonas/Customer-Retention-Intelligence-Platform) | Churn-prediction service — reproducible training pipeline, single and batch (500-record) inference, liveness/readiness probes | scikit-learn · FastAPI · Docker |
+
+### 🛡️ Platform, security &amp; infrastructure
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**VulnSift**](https://github.com/kirilurbonas/VulnSift) | AI security triage — Claude scores real-world risk and flags false positives across SARIF / Snyk / Semgrep / Trivy, then generates fix patches and PRs | Python · Claude API · GitHub Actions |
+| [**SecretSentinel**](https://github.com/kirilurbonas/SecretSentinel) | Secrets security platform — pre-commit scanning CLI, AES-256-GCM vault, SQS-driven rotation workers, Prometheus metrics, React dashboard | Go · FastAPI · Node.js · PostgreSQL · React |
+| [**pipeline-armor**](https://github.com/kirilurbonas/pipeline-armor) | Reusable DevSecOps GitHub Actions — SAST, container/IaC scanning, secret detection, SBOM, and one unified deploy gate | GitHub Actions · Python |
+| [**terraform-aws-blueprint**](https://github.com/kirilurbonas/terraform-aws-blueprint) | Production-grade AWS module library — VPC · EKS · RDS · IAM · KMS · S3 — validated inputs, examples, CI and tfsec gating | Terraform |
 
 ### 📊 Impact delivered in production
 
@@ -37,16 +55,26 @@
 
 </div>
 
-### 📌 Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| [**terraform-aws-blueprint**](https://github.com/kirilurbonas/terraform-aws-blueprint) | Production-grade reusable AWS module library — VPC · EKS · RDS · IAM · KMS — with tests, CI, and tfsec gating | Terraform |
-| [**pipeline-armor**](https://github.com/kirilurbonas/pipeline-armor) | Reusable DevSecOps GitHub Actions — SAST, container/IaC scanning, SBOM, and a unified deploy gate | GitHub Actions · Python |
-| [**VulnSift**](https://github.com/kirilurbonas/VulnSift) | AI-powered security triage — Claude scores real risk and flags false positives from SARIF / Snyk output | Python |
-| [**RAG-DocQA**](https://github.com/kirilurbonas/RAG-DocQA) | Document Q&amp;A with RAG — LangChain + ChromaDB, answers with source citations | Python |
-
 ### 🧰 Tech stack
+
+**AI/ML**
+
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F61?style=flat-square)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/sentence--transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+**Languages &amp; Frameworks**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 **Cloud &amp; Containers**
 
@@ -73,16 +101,9 @@
 ![Vault](https://img.shields.io/badge/Vault-FFEC6E?style=flat-square&logo=vault&logoColor=black)
 ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=aquasecurity&logoColor=white)
 
-**AI/ML &amp; Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-
 ### 📜 Certifications
 
-**Microsoft AI &amp; ML Engineering** · **IBM DevOps &amp; Software Engineering** · **IBM Full Stack Developer** · **Google IT Support** 
+**Microsoft AI &amp; ML Engineering** · **IBM DevOps &amp; Software Engineering** · **IBM Full Stack Developer** · **Google IT Support**
 
 <!--
 ════════════════════════════════════════════════════════════════════════════
