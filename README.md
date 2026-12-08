@@ -8,13 +8,15 @@
 
 <a href="https://www.linkedin.com/in/kiril-urbonas-22089017a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:kiril.u@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.devopsness.com"><img src="https://img.shields.io/badge/Blog-devopsness.com-1f6feb?style=for-the-badge&logo=hashnode&logoColor=white" alt="Blog"></a>
+<a href="https://kirilurbonas.com"><img src="https://img.shields.io/badge/Portfolio-kirilurbonas.com-24292f?style=for-the-badge&logo=About.me&logoColor=white" alt="Portfolio"></a>
 <img src="https://img.shields.io/badge/📍_Tel_Aviv-Israel-555?style=for-the-badge" alt="Location">
 
 </div>
 
 ---
 
-I've spent 8+ years running production cloud infrastructure: AWS migrations, EKS platforms, CI/CD and security pipelines, and the observability that keeps them healthy. Today I work with enterprise customers on DevSecOps, and I build tools that make infrastructure safer, cheaper and easier to run, increasingly with LLMs in the loop.
+I've spent 8+ years running production cloud infrastructure: AWS migrations, EKS platforms, CI/CD and security pipelines, and the observability that keeps them healthy. Most recently I worked hands-on with enterprise customers on DevSecOps and software supply chain security. Now I build tools that make infrastructure safer, cheaper and easier to run, increasingly with LLMs in the loop.
 
 🔭 **Currently building** — reliability and security tooling: backup fire drills that prove you can actually restore ([FireDrill](https://github.com/kirilurbonas/FireDrill)), supply-chain security for open-weights LLMs on Kubernetes ([AegisLLM](https://github.com/kirilurbonas/AegisLLM)), and AI triage that separates real risk from scanner noise ([VulnSift](https://github.com/kirilurbonas/VulnSift)).
 
@@ -35,7 +37,18 @@ I've spent 8+ years running production cloud infrastructure: AWS migrations, EKS
 | [**AegisLLM**](https://github.com/kirilurbonas/AegisLLM) | Secure LLM supply chain — scan, inventory, sign and verify open-weights models before Kubernetes will run them | Python · Kubernetes · Sigstore |
 | [**VulnSift**](https://github.com/kirilurbonas/VulnSift) | AI security triage — Claude scores real-world risk and flags false positives across SARIF / Snyk / Semgrep / Trivy, then generates fix patches and PRs | Python · Claude API · GitHub Actions |
 | [**SecretSentinel**](https://github.com/kirilurbonas/SecretSentinel) | Secrets security platform — pre-commit scanning CLI, AES-256-GCM vault, SQS-driven rotation workers, Prometheus metrics, React dashboard | Go · FastAPI · Node.js · PostgreSQL · React |
+| [**swift-mcp**](https://github.com/kirilurbonas/swift-mcp) | MCP server that gives AI coding agents native Xcode and iOS Simulator control — build, test, run, screenshot and debug iOS apps from an agent conversation | TypeScript · MCP · Xcode |
 | [**RAG-DocQA**](https://github.com/kirilurbonas/RAG-DocQA) | Document Q&amp;A over PDF / DOCX / Markdown — semantic retrieval, streaming answers, every response traced back to its source | FastAPI · ChromaDB · React |
+
+### ✍️ Writing
+
+- [Race conditions in serverless apps: fix them in Postgres](https://www.prisma.io/blog/race-conditions-in-serverless-apps) — guest post on the Prisma blog
+- [kubectl Cheat Sheet 2026: 60 Commands by Task](https://www.devopsness.com/blog/kubectl-cheatsheet)
+- [Docker Error Troubleshooting: The Complete Guide](https://www.devopsness.com/blog/docker-error-troubleshooting-guide)
+- [Best Infrastructure-as-Code Tools in 2026](https://www.devopsness.com/blog/best-iac-tools)
+- [AI Gateway Comparison 2026: LiteLLM, nexos.ai, Cloudflare, Kong and More](https://www.devopsness.com/blog/ai-gateway-comparison)
+
+More at **[devopsness.com](https://www.devopsness.com)** — practical DevOps, cloud and AI-infrastructure guides (~10k readers a month).
 
 ### 📊 Impact delivered in production
 
